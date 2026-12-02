@@ -60,9 +60,9 @@ header .day02 {
 }
 
 /**/
-.form-control{
-    height: 30px;
-    width:100px;
+.form-control {
+  height: 30px;
+  width: 100px;
 }
 .con01 {
   margin: 15px auto 10px;
@@ -146,29 +146,31 @@ header .day02 {
   width: 750px;
   height: 300px;
   /* background-color: rgba(0, 0, 0, 0.5); */
-  margin:190px auto;
+  margin: 190px auto;
   z-index: 1;
 }
-#ggif img{width:100%;
-transition: 0.5s;}
+#ggif img {
+  width: 100%;
+  transition: 0.5s;
+}
 /**/
-.sun{
-  position:absolute;
-  width:250px;
-  height:250px;
-  top:30px;
-  left:30px;
+.sun {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  top: 30px;
+  left: 30px;
 }
-.rain{
-  position:absolute;
-  width:250px;
-  height:250px;
-  top:30px;
-  right:50px;
+.rain {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  top: 30px;
+  right: 50px;
 }
-.sun img{
-    width:100% 
+.sun img {
+  width: 100%;
 }
-.rain img{
-    width:100% 
+.rain img {
+  width: 100%;
 }

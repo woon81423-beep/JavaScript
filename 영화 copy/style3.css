@@ -1,0 +1,580 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  word-break: keep-all;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+h3 {
+  text-align: center;
+  color: #000;
+  font-weight: 800;
+  font-size: 2rem;
+  text-shadow: 2px 2px 5px rgba(247, 121, 19, 0.9);
+}
+
+/*무비카드*/
+#movieBoard {
+  width: 90%;
+  /* border: 1px solid red; */
+  margin: 50px auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.cards {
+  width: calc((100% - 60) / 4);
+}
+.imgBox {
+  width: 100%;
+  position: relative;
+  color: #fff;
+}
+.imgBox .overview {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  font-size: 0.5rem;
+  padding: 1rem;
+}
+.imgBox p.avg {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.2rem;
+  color: orange;
+  font-weight: 700;
+}
+
+#movieBoard img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+#movieBoard h2 {
+  text-align: center;
+}
+/*검색*/
+.serch {
+  margin: 20px 0px 50px;
+  display: flex;
+  justify-content: center;
+}
+
+/*스와이퍼*/
+html,
+body {
+  position: relative;
+  height: 100%;
+}
+
+body {
+  background: url(img/empty-theater-stage.jpg) no-repeat center/cover;
+  background-attachment: fixed;
+  font-family:
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 14px;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.swiper {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.swiper-slide {
+  background-position: center;
+  background-size: cover;
+  width: 300px;
+  height: 450px;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* header */
+header {
+  width: 100vw;
+  height: 80px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background-color: #000; */
+}
+header .hed {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 999;
+  position: fixed;
+  top: 0;
+}
+header h1 {
+  width: 150px;
+  margin: 0;
+}
+
+header h1 img {
+  width: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+/* 메뉴 */
+header .menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+}
+
+header .menu button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 10px 0;
+  transition: 0.3s;
+  text-shadow: 1px 1px 5px #000;
+}
+
+header .menu button:hover {
+  color: #e5a12a;
+}
+
+/* 검색 */
+header .serch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+header .serch input {
+  width: 190px;
+  height: 38px;
+  padding: 0 15px;
+  border: 1px solid #555;
+  border-radius: 30px;
+  background: #171717;
+  color: #fff;
+  outline: none;
+}
+
+header .serch input::placeholder {
+  color: #999;
+}
+
+header .serch button {
+  height: 38px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 30px;
+  background: #e5a12a;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+header .serch button:hover {
+  background: #fff;
+}
+
+/* 반응형 */
+@media (max-width: 1199px) {
+  header .hed {
+    height: 50px;
+  }
+  header h1 {
+    width: 110px;
+  }
+
+  header .menu {
+    gap: 15px;
+  }
+
+  header .menu button {
+    font-size: 13px;
+  }
+
+  header .serch input {
+    width: 140px;
+    margin-left: 10px;
+  }
+  /*visual*/
+  #visual {
+    margin-top: 100px;
+    position: relative;
+  }
+  #visual .tiket01 {
+    width: 110%;
+    max-width: 800px;
+    margin: 50px auto;
+    transform: translatex(10%);
+  }
+  #visual .tiket02 {
+    width: 120%;
+    max-width: 800px;
+    margin: 0px auto;
+    position: absolute;
+    top: -100px;
+    right: -30%;
+    /* background-color: #fff; */
+  }
+  /*con02*/
+  /* con02 */
+  .movie {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+    width: 90%;
+  }
+  .movieInfo span {
+    display: none;
+    font-size: 0px;
+  }
+  .poster {
+    width: 300px;
+    height: 450px;
+    position: relative;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 20px;
+  }
+
+  .poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* 어두운 배경 */
+  .poster::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    transition: 0.5s;
+  }
+
+  /* 오버뷰 */
+  .poster .overview {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    font-size: 13px;
+    line-height: 1.6;
+    opacity: 0;
+    transition: 0.5s;
+    z-index: 2;
+  }
+
+  /* 평점 */
+  .poster .avg {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: orange;
+    font-size: 18px;
+    opacity: 0;
+    transition: 0.5s;
+    z-index: 2;
+  }
+
+  .poster:hover::after,
+  .poster:hover .overview,
+  .poster:hover .avg {
+    opacity: 1;
+  }
+  /*con03 반응형*/
+  #con03 {
+    width: 90%;
+    margin: 100px auto;
+
+  }
+
+  #con03 .con03Swiper {
+    width: 100%;
+    height: 1000px;
+  }
+
+  #con03 .swiper-slide {
+    position: relative;
+    width: 300px;
+    height: 450px;
+    object-fit: cover;
+    overflow: hidden;
+    /* background: #333; */
+    
+  }
+
+  #con03 .swiper-slide img {
+    width: 300px;
+    height: 450px;
+    object-fit: cover;
+  }
+}
+/*visual*/
+#visual {
+  margin-top: 100px;
+  position: relative;
+}
+#visual .tiket01 {
+  width: 110%;
+  max-width: 1000px;
+  margin: 50px auto;
+  transform: translatex(-10%);
+}
+#visual .tiket02 {
+  width: 120%;
+  max-width: 1000px;
+  margin: 0px auto;
+  position: absolute;
+  top: -100px;
+  right: 10%;
+}
+#visual img {
+  width: 100%;
+}
+/*container*/
+/*con01*/
+#con01 {
+  margin: 100px auto;
+}
+#con01 .swiper-slide {
+  position: relative;
+  overflow: hidden;
+}
+#con01 .swiper-slide::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  transition: 0.5s;
+  z-index: 1;
+}
+#con01 .swiper-slide:hover::after {
+  opacity: 1;
+}
+#con01 .swiper-slide .overview {
+  position: absolute;
+  top: 20px;
+  padding: 20px;
+  opacity: 0;
+  transition: 0.5s;
+  z-index: 2;
+}
+#con01 .swiper-slide:hover .overview {
+  opacity: 1;
+}
+/*con02*/
+#con02 {
+  width: 90%;
+  max-width: 1400px;
+}
+.intro {
+  display: flex;
+  /* background-color: #ccc; */
+}
+.left {
+  width: 40%;
+  height: 100vh;
+  padding-top: 100px;
+  text-align: center;
+}
+.right {
+  width: 60%;
+  flex-shrink: 0;
+}
+.right li {
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.movie {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  width: 90%;
+}
+
+.movie img {
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.movie div {
+  flex: 1;
+}
+
+.movie h2 {
+  font-size: 1.2rem;
+  margin: 0px auto;
+  padding-left: 20px;
+  text-shadow: 1px 1px 7px rgba(0, 0, 0, 0.9);
+}
+
+.movie p {
+  font-size: 12px;
+  line-height: 1.6;
+}
+.movie span {
+  display: flex;
+  justify-content: right;
+}
+
+/*con03*/
+
+#con03 {
+  width: 90%;
+  margin: 100px auto;
+}
+
+#con03 .con03Swiper {
+  width: 100%;
+  height: 1000px;
+}
+
+#con03 .swiper-slide {
+  position: relative;
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+  overflow: hidden;
+  /* background: #333; */
+}
+
+#con03 .swiper-slide img {
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+}
+
+/*con04*/
+.cards {
+  width: 300px;
+  height: 450px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+.cards img {
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.cards div {
+  flex: 1;
+}
+
+.cards h2 {
+  font-size: 1.2rem;
+  margin: 20px auto;
+  padding-left: 20px;
+  text-shadow: 1px 1px 7px rgba(0, 0, 0, 0.9);
+  opacity: 0;
+  transition: 0.5s;
+  z-index: 2;
+  position: relative;
+}
+
+.cards p {
+  font-size: 12px;
+  line-height: 1.6;
+}
+.cards span {
+  display: flex;
+  justify-content: right;
+  display: block;
+}
+/* 어두운 배경 */
+.cards::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  transition: 0.5s;
+  /* z-index: 1; */
+}
+
+/* 오버뷰 */
+.cards .overview {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  opacity: 0;
+  transition: 0.5s;
+  z-index: 2;
+}
+
+/* 평점 */
+.cards .avg {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: orange;
+  font-size: 18px;
+  opacity: 0;
+  transition: 0.5s;
+  z-index: 2;
+}
+
+.cards:hover::after,
+.cards:hover .overview,
+.cards:hover .avg,
+.cards:hover h2 {
+  opacity: 1;
+}

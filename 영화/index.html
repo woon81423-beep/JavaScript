@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="menu">
+      <button onclick="movie('now_playing')">상영영화</button>
+      <button onclick="movie('popular')">인기영화</button>
+      <button onclick="movie('top_rated')">추천영화</button>
+      <button onclick="movie('upcoming')">예정영화</button>
+    </div>
+    <div class="serch">
+      <input
+        id="user"
+        placeholder="영화 이름을 검색하세요"
+        onkeydown="if (event.key === 'Enter' && !event.repeat) play();"
+      /><button id="serchclick">검색</button>
+    </div>
+    <div id="movieBoard">
+      <!-- <div class="card">
+        <div class="imgBox">
+          <img src="img2.jpg" />
+          <p class="overview">
+            독특한 매력이 넘치는 액션 코미디. 신데렐라의 '못된' 의붓자매
+            릴리스가 요정 대모의 요술봉을 훔치면서 우리가 알던 동화 속 이야기가
+            완전히 뒤집힌다.
+          </p>
+          <p class="avg"><span >평점</span>6.788</p>
+        </div>
+        <h2 class="title">스텝스</h2>
+      </div> -->
+    </div>
+    <!--script-->
+    <script src="custom2.js"></script>
+  </body>
+</html>

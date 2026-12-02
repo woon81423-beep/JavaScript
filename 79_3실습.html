@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+
+      let users = [
+          {name :"mbc", age : 20},
+          {name : "홍길동", age : 15}
+      ]
+      users = users.filter((user) =>{
+        return user.age >= 20
+      })
+      console.log(users)
+      users2 = users.filter((user) =>{
+        return user.age >= 20
+      })
+      console.log(users2)
+    </script>
+  </body>
+</html>

@@ -1,0 +1,68 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  word-break: keep-all;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+/**/
+.menu {
+  text-align: center;
+  margin: 50px 0 20px;
+}
+#movieBoard {
+  width: 90%;
+  /* border: 1px solid red; */
+  margin: 50px aute;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card {
+  width: calc((100% - 60) / 4);
+}
+.imgBox {
+  width: 100%;
+  position: relative;
+  color: #fff;
+}
+.imgBox .overview {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  font-size: 0.5rem;
+  padding: 1rem;
+}
+.imgBox p.avg {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.2rem;
+  color: orange;
+  font-weight: 700;
+}
+
+img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+#movieBoard h2 {
+  text-align: center;
+}
+/*검색*/
+.serch {
+
+  margin: 20px 0px 50px;
+  display: flex;
+  justify-content: center;
+}

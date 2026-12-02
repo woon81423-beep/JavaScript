@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      .bg {
+        background: url(img/bg.png) no-repeat center/cover;
+        width: 100vw;
+        height: 100vh;
+        object-fit: cover;
+        position: relative;
+      }
+      .videoBtn {
+        width: 500px;
+        display: inline-block;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+      @keyframes move {
+        0% {
+          transform: translateY(-25px);
+        }
+        50% {
+          transform: translateY(+25px);
+        }
+        100% {
+          transform: translateY(-25px);
+        }
+      }
+      .bg img {
+        width: 100%;
+        animation: move 2s infinite linear;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg">
+      <a href="index2.html" class="videoBtn" id="videoBtn">
+        <img src="img/note.png" alt="바탕화면" />
+      </a>
+    </div>
+  </body>
+</html>

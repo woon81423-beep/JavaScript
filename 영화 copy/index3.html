@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!--부트스트랩 CDN-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <!--gsap-->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <!--스타일 css-->
+    <link rel="stylesheet" href="style3.css" />
+  </head>
+  <body>
+    <!-- Swiper -->
+    <header>
+      <div class="hed">
+        <!--메뉴-->
+        <h1>
+          <a href="index.html"><img src="img/pngwing.com.png" alt="로고" /></a>
+        </h1>
+        <div class="menu">
+          <button
+            class="menuBtn"
+            data-target="#con01"
+          
+          >
+            인기영화
+          </button>
+          <button
+            class="menuBtn"
+            data-target=".con02"
+          
+          >
+            상영영화
+          </button>
+          <button
+            class="menuBtn"
+            data-target="#con03"
+         
+          >
+            추천영화
+          </button>
+          <button
+            class="menuBtn"
+            data-target="#con04"
+            onclick="movie('upcoming')"
+          >
+            예정영화
+          </button>
+        </div>
+        <div class="serch">
+          <input id="serchInput" placeholder="영화 제목을 입력하세요" />
+          <button class="menuBtn" data-target="#con04" id="serchBtn">
+            검색
+          </button>
+        </div>
+      </div>
+    </header>
+    <!--visual-->
+    <div id="visual">
+      <div class="tiket01">
+        <img src="img/비주얼 (1).png" alt="로고" />
+      </div>
+      <div class="tiket02">
+        <img src="img/비주얼 (2).png" alt="로고" />
+      </div>
+    </div>
+    <!--container-->
+    <div id="container">
+      <!--con01-->
+      <section id="con01">
+        <h3>POPULAR MOVIE</h3>
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <!--스와이퍼 카드-->
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
+      <section class="intro con02">
+        <div class="left">
+          <h3>NOW PLAYING</h3>
+          <p>현재 상영 중인 영화를 만나보세요.</p>
+        </div>
+
+        <ul class="right slide">
+          <!-- 영화 데이터가 들어오는 영역 -->
+        </ul>
+      </section>
+
+      <section id="con03">
+        <h3>TOP-Rated</h3>
+        <div class="swiper con03Swiper">
+          <div class="swiper-wrapper"></div>
+          <div class="con03-pagination"></div>
+        </div>
+      </section>
+
+      <section id="con04">
+        <h3>UP COMING</h3>
+        <div id="movieBoard"></div>
+      </section>
+    </div>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+    <!--script link-->
+    <script src="custom3.js"></script>
+  </body>
+</html>

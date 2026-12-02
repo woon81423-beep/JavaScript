@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let tasks = [
+        { id: 1, content: "html", isComplete: true },
+        { id: 2, content: "css", isComplete: true },
+        { id: 3, content: "jquery", isComplete: false },
+        { id: 4, content: "javascript", isComplete: false },
+      ];
+      tasks = tasks.filter((task) => {
+        return task.isComplete == false;
+      });
+      console.log(tasks);
+    </script>
+  </body>
+</html>
+<!--
+*완료되지 않은 false만 추출
+-->

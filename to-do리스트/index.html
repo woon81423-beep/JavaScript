@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="container">
+      <h2>ToDo List</h2>
+      <section>
+        <h2>오늘의 할일</h2>
+        <input id="user" />
+        <button id="add">+</button>
+      </section>
+      <section>
+        <ul class="tabs">
+          <li class="all on">모두</li>
+          <li class="going">진행중</li>
+          <li class="done">끝남</li>
+        </ul>
+      </section>
+      <div id="taskBoard">
+        <!-- <div class="task">
+          <div>1</div>
+          <div>
+            <button>check</button>
+            <button>delete</button>
+        </div>
+        </div> -->
+      </div>
+    </div>
+    <!--script-->
+    <script src="custom2.js"></script>
+  </body>
+</html>
+<!--
+1.html요소가지고 오기(user, taskboard, add)
+2.input으로 입력한 내용을 담을 수 있는 배열(taskList)
+3.+를 입력하면 input으로 입력한 값을 가지고 오고
+입력한 내용을 taskList에 push
+4.render함수를 만들어서 화면에 보이게 하려고 함
+5.입력한 내용을 taskList배열에 있음
+그러므로 forEach문을 이용해서 화면에 하나씩 보이게 만들면 됨
+-->
